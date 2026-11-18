@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89386a4f409a14ad59de15b2f874bcbb, type: 3}
+  m_Name: OfficeInfiltration
+  m_EditorClassIdentifier: Assembly-CSharp::OfficeInfiltrationStory
+  registerCloseup: {fileID: 21300000, guid: 8fe35edbb306943afb9394a8b8b2fdb0, type: 2}
+  transferCloseup: {fileID: 21300000, guid: 5c28300ad0cfe458f9229ac5dcffe6fc, type: 2}
+  intro:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u5982\u679C\u7238\u7238\u5ABD\u5ABD\u771F\u7684\u88AB\u8ABF\u8D70\uFF0C\u9019\u88E1\u4E00\u5B9A\u6703\u6709\u7D00\u9304\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9580\u53E3\u6709\u4EBA\u770B\u5B88\u2026\u2026\u5F97\u60F3\u8FA6\u6CD5\u7E5E\u904E\u53BB\u3002"
+    breathingHint: 
+  register:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u61C9\u8A72\u5C31\u662F\u9019\u88E1\u2026\u2026\u4EBA\u54E1\u8ABF\u52D5\u767B\u8A18\u7C3F\u3002"
+    breathingHint: 
+  - speakerName: "\u7CFB\u7D71\u65C1\u767D"
+    speakerPortrait: {fileID: 0}
+    content: "\u767B\u8A18\u7C3F\u4E2D\u5217\u6709\u5C45\u6C11\u59D3\u540D\u3001\u8ABF\u52D5\u65E5\u671F\u8207\u5DE5\u4F5C\u5730\u9EDE\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9019\u5E7E\u500B\u4EBA\u90FD\u6709\u767B\u8A18\u2026\u2026"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u53EF\u662F\u2026\u2026\u7238\u7238\u548C\u5ABD\u5ABD\u5462\uFF1F"
+    breathingHint: 
+  - speakerName: "\u7CFB\u7D71\u65C1\u767D"
+    speakerPortrait: {fileID: 0}
+    content: "\u4F60\u518D\u6B21\u7FFB\u95B1\u76F8\u95DC\u9801\u9762\uFF0C\u4F9D\u7136\u6C92\u6709\u627E\u5230\u5169\u4EBA\u7684\u8ABF\u52D5\u7D00\u9304\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u7BA1\u7406\u54E1\u4E0D\u662F\u8AAA\u4ED6\u5011\u88AB\u8ABF\u8D70\u4E86\u55CE\uFF1F"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u5982\u679C\u6C92\u6709\u7D00\u9304\uFF0C\u4ED6\u70BA\u4EC0\u9EBC\u8981\u9019\u9EBC\u8AAA\uFF1F"
+    breathingHint: 
+  registerRepeat:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u6211\u5DF2\u7D93\u7FFB\u904E\u9019\u4E9B\u9801\u9762\uFF0C\u4ECD\u627E\u4E0D\u5230\u7238\u7238\u5ABD\u5ABD\u7684\u8ABF\u52D5\u7D00\u9304\u3002"
+    breathingHint: 
+  cabinetLocked:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u5148\u770B\u770B\u684C\u4E0A\u7684\u8ABF\u52D5\u767B\u8A18\u7C3F\u5427\u3002"
+    breathingHint: 
+  transfer:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9019\u662F\u2026\u2026\u7CE7\u98DF\u8F49\u904B\u7D00\u9304\uFF1F"
+    breathingHint: 
+  - speakerName: "\u7CFB\u7D71\u65C1\u767D"
+    speakerPortrait: {fileID: 0}
+    content: "\u6587\u4EF6\u8A18\u9304\u8457\u8FD1\u671F\u96C6\u4E2D\u5B58\u653E\u7684\u7CE7\u98DF\uFF0C\u4EE5\u53CA\u5373\u5C07\u9032\u884C\u7684\u904B\u9001\u5B89\u6392\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u53EF\u662F\u5927\u5BB6\u5206\u5230\u7684\u98DF\u7269\u660E\u660E\u8D8A\u4F86\u8D8A\u5C11\u2026\u2026"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u70BA\u4EC0\u9EBC\u9084\u6709\u7CE7\u98DF\u8981\u904B\u51FA\u53BB\uFF1F"
+    breathingHint: 
+  - speakerName: "\u7CFB\u7D71\u65C1\u767D"
+    speakerPortrait: {fileID: 0}
+    content: "\u6587\u4EF6\u4E0A\u6A19\u793A\u4E86\u4E00\u8655\u7CE7\u98DF\u5B58\u653E\u5730\u9EDE\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u90A3\u88E1\u4E00\u5B9A\u9084\u6709\u4EC0\u9EBC\u4E8B\u60C5\u779E\u8457\u6211\u5011\u3002"
+    breathingHint: 
+  transferRepeat:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9019\u4E9B\u7CE7\u98DF\u88AB\u96C6\u4E2D\u5B58\u653E\uFF0C\u9084\u5B89\u6392\u4E86\u8F49\u904B\u3002\u6211\u5F97\u53BB\u90A3\u500B\u5B58\u653E\u5730\u9EDE\u770B\u770B\u3002"
+    breathingHint: 
+  exitLocked:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9084\u6C92\u67E5\u6E05\u695A\uFF0C\u5148\u628A\u684C\u4E0A\u548C\u6587\u4EF6\u6AC3\u88E1\u7684\u8CC7\u6599\u770B\u5B8C\u5427\u3002"
+    breathingHint: 
+  escapeIntro:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u7CDF\u4E86\u2026\u2026\u4ED6\u5011\u7684\u4F4D\u7F6E\u8B8A\u4E86\u3002"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u5F97\u8D95\u5FEB\u96E2\u958B\u9019\u88E1\u3002"
+    breathingHint: 
+  ending:
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u7238\u7238\u5ABD\u5ABD\u6C92\u6709\u8ABF\u52D5\u7D00\u9304\u2026\u2026"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u9084\u6709\u90A3\u4E9B\u7CE7\u98DF\u2026\u2026"
+    breathingHint: 
+  - speakerName: "\u5C0F\u660E"
+    speakerPortrait: {fileID: 21300000, guid: 9b8ea2f90d68513590d300d4922d9b3a, type: 3}
+    content: "\u6211\u5FC5\u9808\u77E5\u9053\uFF0C\u4ED6\u5011\u5230\u5E95\u96B1\u779E\u4E86\u4EC0\u9EBC\u3002"
+    breathingHint: 

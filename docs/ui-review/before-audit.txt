@@ -1,0 +1,167 @@
+
+## Cultivation Area
+Canvas EndingCanvas active=True mode=ScreenSpaceOverlay order=100 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+Dialogue LaborDaySystems enabled=False
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Labor LaborDaySystems enabled=True area=2 objective=FieldInteractionUI/ObjectivePanel/QuestText
+Canvas GameplayCanvas active=True mode=ScreenSpaceOverlay order=10 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+EventSystem EventSystem enabled=True modules=InputSystemUIInputModule
+Canvas FieldInteractionUI active=True mode=ScreenSpaceOverlay order=80 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+
+## New Home
+Canvas EndingCanvas active=True mode=ScreenSpaceOverlay order=100 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=EndingCanvas/ArrivalAnnouncement
+  portraitImage=EndingCanvas/ArrivalAnnouncement/StoryImage
+  nameText=null
+  contentText=EndingCanvas/ArrivalAnnouncement/StoryText
+    font=NewHomeUI size=36 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.28) sizeDelta=(-192.00, -116.00)
+  breathingText=EndingCanvas/ArrivalAnnouncement/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.00) sizeDelta=(-192.00, 40.00)
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems/WoodCompletionCutscene enabled=True
+  dialogueRoot=EndingCanvas/ArrivalAnnouncement
+  portraitImage=EndingCanvas/ArrivalAnnouncement/StoryImage
+  nameText=null
+  contentText=EndingCanvas/ArrivalAnnouncement/StoryText
+    font=NewHomeUI size=36 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.28) sizeDelta=(-192.00, -116.00)
+  breathingText=EndingCanvas/ArrivalAnnouncement/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.00) sizeDelta=(-192.00, 40.00)
+Dialogue NewHomeSystems/MotherDialogueController enabled=False
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems/FatherDialogueController enabled=False
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+NewHome NewHomeSystems enabled=True prompt=GameplayCanvas/InteractionPrompt dialog=DialoguePanel
+Quest NewHomeSystems/QuestController enabled=True text=GameplayCanvas/QuestPanel/QuestText active=True
+Evening NewHomeSystems enabled=False uiParent=EndingCanvas
+Canvas GameplayCanvas active=True mode=ScreenSpaceOverlay order=10 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+EventSystem EventSystem enabled=True modules=InputSystemUIInputModule
+
+## New Home Assembly
+Canvas EndingCanvas active=True mode=ScreenSpaceOverlay order=100 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+Dialogue LaborDaySystems enabled=False
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Labor LaborDaySystems enabled=True area=1 objective=GameplayCanvas/QuestPanel/QuestText
+Canvas GameplayCanvas active=True mode=ScreenSpaceOverlay order=10 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+EventSystem EventSystem enabled=True modules=InputSystemUIInputModule
+
+## New Home Interior
+Canvas EndingCanvas active=True mode=ScreenSpaceOverlay order=100 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=EndingCanvas/ArrivalAnnouncement
+  portraitImage=EndingCanvas/ArrivalAnnouncement/StoryImage
+  nameText=null
+  contentText=EndingCanvas/ArrivalAnnouncement/StoryText
+    font=NewHomeUI size=36 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.28) sizeDelta=(-192.00, -116.00)
+  breathingText=EndingCanvas/ArrivalAnnouncement/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.00) sizeDelta=(-192.00, 40.00)
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems/WoodCompletionCutscene enabled=True
+  dialogueRoot=EndingCanvas/ArrivalAnnouncement
+  portraitImage=EndingCanvas/ArrivalAnnouncement/StoryImage
+  nameText=null
+  contentText=EndingCanvas/ArrivalAnnouncement/StoryText
+    font=NewHomeUI size=36 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.28) sizeDelta=(-192.00, -116.00)
+  breathingText=EndingCanvas/ArrivalAnnouncement/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.00, 0.00)/(1.00, 0.00) sizeDelta=(-192.00, 40.00)
+Dialogue NewHomeSystems/MotherDialogueController enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Dialogue NewHomeSystems/FatherDialogueController enabled=True
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+NewHome NewHomeSystems enabled=True prompt=GameplayCanvas/InteractionPrompt dialog=DialoguePanel
+Quest NewHomeSystems/QuestController enabled=True text=GameplayCanvas/QuestPanel/QuestText active=True
+Evening NewHomeSystems enabled=True uiParent=EndingCanvas
+Canvas GameplayCanvas active=True mode=ScreenSpaceOverlay order=10 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+EventSystem EventSystem enabled=True modules=InputSystemUIInputModule
+
+## New Home Morning
+Canvas EndingCanvas active=True mode=ScreenSpaceOverlay order=100 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+Dialogue LaborDaySystems enabled=False
+  dialogueRoot=GameplayCanvas/DialoguePanel
+  portraitImage=GameplayCanvas/DialoguePanel/Portrait
+  nameText=GameplayCanvas/DialoguePanel/SpeakerName
+    font=NewHomeUI size=30 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.77)/(0.95, 1.00) sizeDelta=(0.00, -12.00)
+  contentText=GameplayCanvas/DialoguePanel/Content
+    font=NewHomeUI size=32 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.23)/(0.95, 0.77) sizeDelta=(0.00, 0.00)
+  breathingText=GameplayCanvas/DialoguePanel/ContinueHint
+    font=NewHomeUI size=24 color=RGBA(1.000, 1.000, 1.000, 1.000) anchors=(0.20, 0.00)/(0.97, 0.23) sizeDelta=(0.00, -12.00)
+Labor LaborDaySystems enabled=True area=0 objective=GameplayCanvas/QuestPanel/QuestText
+Canvas GameplayCanvas active=True mode=ScreenSpaceOverlay order=10 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5
+EventSystem EventSystem enabled=True modules=InputSystemUIInputModule
+Canvas IllustratedStoryCanvas active=True mode=ScreenSpaceOverlay order=110 scaler=ScaleWithScreenSize / (1920.00, 1080.00) / 0.5

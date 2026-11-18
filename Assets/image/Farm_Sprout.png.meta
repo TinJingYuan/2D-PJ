@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: c6ceb84edcb3346a3b639f605af67f8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3262715290895212213
+    second: Farm_Sprout_0
+  - first:
+      213: -7365129938823198703
+    second: Farm_Sprout_1
+  - first:
+      213: -6125227111283793511
+    second: Farm_Sprout_2
+  - first:
+      213: -2382031579836790385
+    second: Farm_Sprout_3
+  - first:
+      213: -3781510475465090794
+    second: Farm_Sprout_4
+  - first:
+      213: 2653907425063701368
+    second: Farm_Sprout_5
+  - first:
+      213: 8713653540236699672
+    second: Farm_Sprout_6
+  - first:
+      213: -7786990525151037143
+    second: Farm_Sprout_7
+  - first:
+      213: -7243978799875390689
+    second: Farm_Sprout_8
+  - first:
+      213: -2002879689242065558
+    second: Farm_Sprout_9
+  - first:
+      213: 5460547569105244303
+    second: Farm_Sprout_10
+  - first:
+      213: 4194828504785451148
+    second: Farm_Sprout_11
+  - first:
+      213: 4517143629143807400
+    second: Farm_Sprout_12
+  - first:
+      213: -4160409870441471179
+    second: Farm_Sprout_13
+  - first:
+      213: 7731410990758923827
+    second: Farm_Sprout_14
+  - first:
+      213: -1852342747627154893
+    second: Farm_Sprout_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Farm_Sprout_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 691
+        width: 301
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41a4f2cab188b2d0800000000000000
+      internalID: -3262715290895212213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 663
+        width: 277
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11849dfb75dc9c990800000000000000
+      internalID: -7365129938823198703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_2
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 643
+        width: 305
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99166572562defaa0800000000000000
+      internalID: -6125227111283793511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_3
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 717
+        width: 310
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89c01016e251fed0800000000000000
+      internalID: -2382031579836790385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_4
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 931
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6191c730240658bc0800000000000000
+      internalID: -3781510475465090794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_5
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 0
+        width: 443
+        height: 1006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b81b9fdb294d420800000000000000
+      internalID: 2653907425063701368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_6
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 663
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81822a95abd1de870800000000000000
+      internalID: 8713653540236699672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_7
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 671
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9293a07ef5d0fe390800000000000000
+      internalID: -7786990525151037143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_8
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 427
+        width: 363
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1387f869a7387b90800000000000000
+      internalID: -7243978799875390689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 429
+        width: 343
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65c1eac8875434e0800000000000000
+      internalID: -2002879689242065558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_10
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 642
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8014a73513c7cb40800000000000000
+      internalID: 5460547569105244303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 355
+        width: 367
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c887b69cc46073a30800000000000000
+      internalID: 4194828504785451148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_12
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 631
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a51986a23e10be30800000000000000
+      internalID: 4517143629143807400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 387
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533ae4004414346c0800000000000000
+      internalID: -4160409870441471179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_14
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 41
+        width: 362
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e8cb4555d7b4b60800000000000000
+      internalID: 7731410990758923827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farm_Sprout_15
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 0
+        width: 357
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332996dc5182b46e0800000000000000
+      internalID: -1852342747627154893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Farm_Sprout_0: -3262715290895212213
+      Farm_Sprout_1: -7365129938823198703
+      Farm_Sprout_10: 5460547569105244303
+      Farm_Sprout_11: 4194828504785451148
+      Farm_Sprout_12: 4517143629143807400
+      Farm_Sprout_13: -4160409870441471179
+      Farm_Sprout_14: 7731410990758923827
+      Farm_Sprout_15: -1852342747627154893
+      Farm_Sprout_2: -6125227111283793511
+      Farm_Sprout_3: -2382031579836790385
+      Farm_Sprout_4: -3781510475465090794
+      Farm_Sprout_5: 2653907425063701368
+      Farm_Sprout_6: 8713653540236699672
+      Farm_Sprout_7: -7786990525151037143
+      Farm_Sprout_8: -7243978799875390689
+      Farm_Sprout_9: -2002879689242065558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

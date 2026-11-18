@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986c2b58006ef49b58d4526619d84882, type: 3}
+  m_Name: WeeksLaterHome
+  m_EditorClassIdentifier: Assembly-CSharp::IllustratedStory
+  storyId: WEEKS_LATER_HOME
+  pages:
+  - illustration: {fileID: 21300000, guid: 8b4b617c20d5540d0a0c6a993a4e04fa, type: 3}
+    narration: "\u5E7E\u500B\u661F\u671F\u904E\u53BB\u4E86\u3002\n\u7236\u89AA\u4FEE\u88DC\u4E86\u623F\u5C4B\uFF0C\u6BCD\u89AA\u6574\u7406\u8457\u6211\u5011\u50C5\u6709\u7684\u6771\u897F\u3002\n\u6211\u5011\u7D42\u65BC\u6162\u6162\u6709\u4E86\u4E00\u500B\u80FD\u906E\u98A8\u907F\u96E8\u7684\u5730\u65B9\u3002"
+  - illustration: {fileID: 21300000, guid: 68a0995e597994301af974d867811be2, type: 3}
+    narration: "\u6BCF\u5929\u6E05\u6668\uFF0C\u6211\u5011\u90FD\u8DDF\u8457\u5176\u4ED6\u5C45\u6C11\u524D\u5F80\u8FB2\u5730\u3002\n\u65E5\u5B50\u5F88\u8F9B\u82E6\uFF0C\u4F46\u81F3\u5C11\uFF0C\u6211\u5011\u9084\u80FD\u4E00\u8D77\u5403\u665A\u98EF\u3002\n\u6211\u66FE\u7D93\u4EE5\u70BA\uFF0C\u53EA\u8981\u7E7C\u7E8C\u52AA\u529B\uFF0C\u751F\u6D3B\u7E3D\u6709\u4E00\u5929\u6703\u8B8A\u597D\u3002"
+  - illustration: {fileID: 21300000, guid: e5b7b61de4764428ca4c71bd2e2ff671, type: 3}
+    narration: "\u53EF\u662F\uFF0C\u5206\u5230\u6211\u5011\u624B\u4E0A\u7684\u7CE7\u98DF\uFF0C\u537B\u4E00\u5929\u6BD4\u4E00\u5929\u5C11\u3002\n\u7BA1\u7406\u54E1\u8AAA\uFF0C\u662F\u56E0\u70BA\u6536\u6210\u4E0D\u597D\u3002\n\u4F46\u6211\u5011\u6BCF\u5929\u90FD\u5728\u7530\u88E1\u5DE5\u4F5C\uFF0C\u6C92\u6709\u4EBA\u77E5\u9053\u90A3\u4E9B\u7CE7\u98DF\u7A76\u7ADF\u53BB\u4E86\u54EA\u88E1\u3002"

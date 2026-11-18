@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: 93ab6fcf406224225b60889c5d2c2c88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8765924942528026769
+    second: Direction_Sign_0
+  - first:
+      213: 5006123437733795877
+    second: Direction_Sign_1
+  - first:
+      213: 6695660490016126328
+    second: Direction_Sign_2
+  - first:
+      213: -220676412843873374
+    second: Direction_Sign_3
+  - first:
+      213: -9026905767578795857
+    second: Direction_Sign_4
+  - first:
+      213: 54274927783671797
+    second: Direction_Sign_5
+  - first:
+      213: -2712433466788820726
+    second: Direction_Sign_6
+  - first:
+      213: 8222686510606827396
+    second: Direction_Sign_7
+  - first:
+      213: 2387703917122763145
+    second: Direction_Sign_8
+  - first:
+      213: 5879572105455826550
+    second: Direction_Sign_9
+  - first:
+      213: -8825800061730091123
+    second: Direction_Sign_10
+  - first:
+      213: 5941317752665614869
+    second: Direction_Sign_11
+  - first:
+      213: 6794900702514152342
+    second: Direction_Sign_12
+  - first:
+      213: -5542637763989466181
+    second: Direction_Sign_13
+  - first:
+      213: -2707175356672035998
+    second: Direction_Sign_14
+  - first:
+      213: 5689233628537556173
+    second: Direction_Sign_15
+  - first:
+      213: 5716279804738743480
+    second: Direction_Sign_16
+  - first:
+      213: -751534907386161538
+    second: Direction_Sign_17
+  - first:
+      213: -5241011812954409852
+    second: Direction_Sign_18
+  - first:
+      213: -3726273526626272517
+    second: Direction_Sign_19
+  - first:
+      213: -5585916044461184411
+    second: Direction_Sign_20
+  - first:
+      213: 2717726839896318848
+    second: Direction_Sign_21
+  - first:
+      213: -8142161876645218817
+    second: Direction_Sign_22
+  - first:
+      213: 7671313349010520202
+    second: Direction_Sign_23
+  - first:
+      213: 5014857419212438917
+    second: Direction_Sign_24
+  - first:
+      213: -7292321104976427059
+    second: Direction_Sign_25
+  - first:
+      213: -7001513851088139891
+    second: Direction_Sign_26
+  - first:
+      213: -8615533559691891660
+    second: Direction_Sign_27
+  - first:
+      213: 6236845242807968043
+    second: Direction_Sign_28
+  - first:
+      213: 4673195891989553851
+    second: Direction_Sign_29
+  - first:
+      213: -3916252277574602472
+    second: Direction_Sign_30
+  - first:
+      213: -8828286566025727633
+    second: Direction_Sign_31
+  - first:
+      213: -8284072795593257675
+    second: Direction_Sign_32
+  - first:
+      213: -7428377243910503516
+    second: Direction_Sign_33
+  - first:
+      213: 7764879836550095674
+    second: Direction_Sign_34
+  - first:
+      213: -7739480048263120846
+    second: Direction_Sign_35
+  - first:
+      213: -8345168146519151632
+    second: Direction_Sign_36
+  - first:
+      213: -7929673237773362717
+    second: Direction_Sign_37
+  - first:
+      213: -2535325507485922308
+    second: Direction_Sign_38
+  - first:
+      213: 3282117698212783040
+    second: Direction_Sign_39
+  - first:
+      213: 357617010001924283
+    second: Direction_Sign_40
+  - first:
+      213: 7495671096064445419
+    second: Direction_Sign_41
+  - first:
+      213: -4149430406932283243
+    second: Direction_Sign_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Direction_Sign_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 623
+        width: 227
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6761e865bd295680800000000000000
+      internalID: -8765924942528026769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 1441
+        height: 1003
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52851e73eb2597540800000000000000
+      internalID: 5006123437733795877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_2
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 926
+        width: 57
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87577049db3cbec50800000000000000
+      internalID: 6695660490016126328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_3
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 991
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab2222c8ffffecf0800000000000000
+      internalID: -220676412843873374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_4
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 943
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa08a8ee70df9b280800000000000000
+      internalID: -9026905767578795857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_5
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 963
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f771ce52c2d0c000800000000000000
+      internalID: 54274927783671797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 961
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09cb2f02208b5ad0800000000000000
+      internalID: -2712433466788820726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_7
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 859
+        width: 131
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fbd14d0d9dc1270800000000000000
+      internalID: 8222686510606827396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 917
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98939e0ef04d22120800000000000000
+      internalID: 2387703917122763145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_9
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 857
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6767df8bdaf689150800000000000000
+      internalID: 5879572105455826550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_10
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 668
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f05fdda95748580800000000000000
+      internalID: -8825800061730091123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_11
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 707
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a2b51840dc37250800000000000000
+      internalID: 5941317752665614869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_12
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 702
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693886120365c4e50800000000000000
+      internalID: 6794900702514152342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_13
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 572
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb31ebed1589413b0800000000000000
+      internalID: -5542637763989466181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_14
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 629
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2633fd83b5e2e6ad0800000000000000
+      internalID: -2707175356672035998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_15
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 615
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc0031a7d734fe40800000000000000
+      internalID: 5689233628537556173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_16
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 607
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc213e323e445f40800000000000000
+      internalID: 5716279804738743480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_17
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 564
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7611f8cbf20295f0800000000000000
+      internalID: -751534907386161538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 129
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484f931368f2447b0800000000000000
+      internalID: -5241011812954409852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_19
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 333
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfabf7d58fd994cc0800000000000000
+      internalID: -3726273526626272517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_20
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 329
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a6cb8f3f6da72b0800000000000000
+      internalID: -5585916044461184411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_21
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 368
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083a098692e47b520800000000000000
+      internalID: 2717726839896318848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_22
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 279
+        width: 65
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff575d689ea310f80800000000000000
+      internalID: -8142161876645218817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_23
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 227
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88fb78b8daf57a60800000000000000
+      internalID: 7671313349010520202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_24
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 255
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58db36fb04a589540800000000000000
+      internalID: 5014857419212438917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_25
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 416
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7cbc567987cca90800000000000000
+      internalID: -7292321104976427059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_26
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 257
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d890aef7f30a5de90800000000000000
+      internalID: -7001513851088139891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_27
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 455
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cab10efd97f6880800000000000000
+      internalID: -8615533559691891660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_28
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 295
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2167a044b9bd8650800000000000000
+      internalID: 6236845242807968043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_29
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 165
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb22ad377e68ad040800000000000000
+      internalID: 4673195891989553851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_30
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 143
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811f9508d4da6a9c0800000000000000
+      internalID: -3916252277574602472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_31
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 142
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61fea87420ab7580800000000000000
+      internalID: -8828286566025727633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_32
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 151
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dcf2deeaf090d80800000000000000
+      internalID: -8284072795593257675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 97
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a38e1ff04a19e890800000000000000
+      internalID: -7428377243910503516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_34
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 109
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33692d321562cb60800000000000000
+      internalID: 7764879836550095674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_35
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 109
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238bd01d6e7d79490800000000000000
+      internalID: -7739480048263120846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 103
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb22db09c1003c80800000000000000
+      internalID: -8345168146519151632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_37
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 81
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9d895143424f190800000000000000
+      internalID: -7929673237773362717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_38
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 63
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb805832e6b0dcd0800000000000000
+      internalID: -2535325507485922308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_39
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 55
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3eef838ac6c8d20800000000000000
+      internalID: 3282117698212783040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_40
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 109
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb05dce96c286f400800000000000000
+      internalID: 357617010001924283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_41
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 103
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb851ae529f50860800000000000000
+      internalID: 7495671096064445419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Direction_Sign_42
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 23
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c89e87034a66c0800000000000000
+      internalID: -4149430406932283243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Direction_Sign_0: -8765924942528026769
+      Direction_Sign_1: 5006123437733795877
+      Direction_Sign_10: -8825800061730091123
+      Direction_Sign_11: 5941317752665614869
+      Direction_Sign_12: 6794900702514152342
+      Direction_Sign_13: -5542637763989466181
+      Direction_Sign_14: -2707175356672035998
+      Direction_Sign_15: 5689233628537556173
+      Direction_Sign_16: 5716279804738743480
+      Direction_Sign_17: -751534907386161538
+      Direction_Sign_18: -5241011812954409852
+      Direction_Sign_19: -3726273526626272517
+      Direction_Sign_2: 6695660490016126328
+      Direction_Sign_20: -5585916044461184411
+      Direction_Sign_21: 2717726839896318848
+      Direction_Sign_22: -8142161876645218817
+      Direction_Sign_23: 7671313349010520202
+      Direction_Sign_24: 5014857419212438917
+      Direction_Sign_25: -7292321104976427059
+      Direction_Sign_26: -7001513851088139891
+      Direction_Sign_27: -8615533559691891660
+      Direction_Sign_28: 6236845242807968043
+      Direction_Sign_29: 4673195891989553851
+      Direction_Sign_3: -220676412843873374
+      Direction_Sign_30: -3916252277574602472
+      Direction_Sign_31: -8828286566025727633
+      Direction_Sign_32: -8284072795593257675
+      Direction_Sign_33: -7428377243910503516
+      Direction_Sign_34: 7764879836550095674
+      Direction_Sign_35: -7739480048263120846
+      Direction_Sign_36: -8345168146519151632
+      Direction_Sign_37: -7929673237773362717
+      Direction_Sign_38: -2535325507485922308
+      Direction_Sign_39: 3282117698212783040
+      Direction_Sign_4: -9026905767578795857
+      Direction_Sign_40: 357617010001924283
+      Direction_Sign_41: 7495671096064445419
+      Direction_Sign_42: -4149430406932283243
+      Direction_Sign_5: 54274927783671797
+      Direction_Sign_6: -2712433466788820726
+      Direction_Sign_7: 8222686510606827396
+      Direction_Sign_8: 2387703917122763145
+      Direction_Sign_9: 5879572105455826550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,7 @@
+New Home: arrival closes; shared HUD, original quest binding and no duplicate canvas.
+New Home: all three real F wood interactions update HUD.
+New Home: delivery/build illustration closes and quest advances.
+New Home -> Interior original F scene travel passed.
+Interior: shared HUD, saved rest panel, old quest references retained.
+Interior: both parent F dialogues close, broadcasts update original quest 2/2.
+Interior: bed F opens saved styled choice; testing cancel.

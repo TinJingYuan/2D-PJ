@@ -1,0 +1,3562 @@
+fileFormatVersion: 2
+guid: 7ed47841967994ecc9f6188d9e3997b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3111629354454393920
+    second: wolk_0
+  - first:
+      213: 1682845343070946733
+    second: wolk_1
+  - first:
+      213: 5058582919233763331
+    second: wolk_2
+  - first:
+      213: -6499754691004479692
+    second: wolk_3
+  - first:
+      213: 5091592020444902599
+    second: wolk_4
+  - first:
+      213: 5270931931823496673
+    second: wolk_5
+  - first:
+      213: 6652312489242133183
+    second: wolk_6
+  - first:
+      213: -5700936952724091693
+    second: wolk_7
+  - first:
+      213: 1611051541046464113
+    second: wolk_8
+  - first:
+      213: -6700593131460236126
+    second: wolk_9
+  - first:
+      213: -1932292182319977995
+    second: wolk_10
+  - first:
+      213: -791820185036711673
+    second: wolk_11
+  - first:
+      213: 2310604029056945258
+    second: wolk_12
+  - first:
+      213: 5362852040770770837
+    second: wolk_13
+  - first:
+      213: -6144084192075812309
+    second: wolk_14
+  - first:
+      213: -2122297227636969698
+    second: wolk_15
+  - first:
+      213: -227068567518397742
+    second: wolk_16
+  - first:
+      213: 3854810813836932919
+    second: wolk_17
+  - first:
+      213: 4788670032190619679
+    second: wolk_18
+  - first:
+      213: 8041735497891870899
+    second: wolk_19
+  - first:
+      213: 3929254580769075378
+    second: wolk_20
+  - first:
+      213: -129500748104865368
+    second: wolk_21
+  - first:
+      213: 980493560022593863
+    second: wolk_22
+  - first:
+      213: 2137322774836589454
+    second: wolk_23
+  - first:
+      213: 4714498419551031773
+    second: wolk_24
+  - first:
+      213: -6645280184055065425
+    second: wolk_25
+  - first:
+      213: 5222001653900971543
+    second: wolk_26
+  - first:
+      213: 5286928518668073600
+    second: wolk_27
+  - first:
+      213: 2443131908101400984
+    second: wolk_28
+  - first:
+      213: 1636693238428580685
+    second: wolk_29
+  - first:
+      213: 6357925473221357489
+    second: wolk_30
+  - first:
+      213: 606773122086258597
+    second: wolk_31
+  - first:
+      213: -950511711023637468
+    second: wolk_32
+  - first:
+      213: -5110656453795764262
+    second: wolk_33
+  - first:
+      213: -2937877018378446882
+    second: wolk_34
+  - first:
+      213: -8615848774882921635
+    second: wolk_35
+  - first:
+      213: 2384833556792929999
+    second: wolk_36
+  - first:
+      213: -4698867918665579726
+    second: wolk_37
+  - first:
+      213: -6332676855761269983
+    second: wolk_38
+  - first:
+      213: -2374624509992726123
+    second: wolk_39
+  - first:
+      213: 7522494587558536770
+    second: wolk_40
+  - first:
+      213: 6495736743054141013
+    second: wolk_41
+  - first:
+      213: 8361307228217532277
+    second: wolk_42
+  - first:
+      213: 4765395473754236579
+    second: wolk_43
+  - first:
+      213: 2327393140004108603
+    second: wolk_44
+  - first:
+      213: 7252813547460475738
+    second: wolk_45
+  - first:
+      213: 4924959058314114817
+    second: wolk_46
+  - first:
+      213: -8983886602205046689
+    second: wolk_47
+  - first:
+      213: 3580103723122024136
+    second: wolk_48
+  - first:
+      213: 553504506423170476
+    second: wolk_49
+  - first:
+      213: 8435454379355035843
+    second: wolk_50
+  - first:
+      213: -445254891157457128
+    second: wolk_51
+  - first:
+      213: 35623771572365662
+    second: wolk_52
+  - first:
+      213: -8186562873911694515
+    second: wolk_53
+  - first:
+      213: 5049411042397108938
+    second: wolk_54
+  - first:
+      213: -3208818669324745466
+    second: wolk_55
+  - first:
+      213: 1319318908658145842
+    second: wolk_56
+  - first:
+      213: 6013457815829437068
+    second: wolk_57
+  - first:
+      213: -7054728770063704273
+    second: wolk_58
+  - first:
+      213: 2174532070230690205
+    second: wolk_59
+  - first:
+      213: -3794841023892891354
+    second: wolk_60
+  - first:
+      213: 6184540990550747419
+    second: wolk_61
+  - first:
+      213: -2138449839348895695
+    second: wolk_62
+  - first:
+      213: 9204602547401491951
+    second: wolk_63
+  - first:
+      213: -7768469796363023823
+    second: wolk_64
+  - first:
+      213: -3589085189728969268
+    second: wolk_65
+  - first:
+      213: 5316080515322299760
+    second: wolk_66
+  - first:
+      213: 8910853610292537260
+    second: wolk_67
+  - first:
+      213: -6494686117042298656
+    second: wolk_68
+  - first:
+      213: 1116185635419876799
+    second: wolk_69
+  - first:
+      213: -1643586824920824999
+    second: wolk_70
+  - first:
+      213: -4916456530126079514
+    second: wolk_71
+  - first:
+      213: -2252858662960410925
+    second: wolk_72
+  - first:
+      213: -5482579717628106214
+    second: wolk_73
+  - first:
+      213: 7643740933890802362
+    second: wolk_74
+  - first:
+      213: -2408140486406770584
+    second: wolk_75
+  - first:
+      213: 5351262079065687111
+    second: wolk_76
+  - first:
+      213: 7540740655640411064
+    second: wolk_77
+  - first:
+      213: -1326452218039275701
+    second: wolk_78
+  - first:
+      213: -5489345781448852846
+    second: wolk_79
+  - first:
+      213: -2874085803571724283
+    second: wolk_80
+  - first:
+      213: -936304286479224467
+    second: wolk_81
+  - first:
+      213: -4171493342196554039
+    second: wolk_82
+  - first:
+      213: -3346347439426817357
+    second: wolk_83
+  - first:
+      213: -7439417778861698751
+    second: wolk_84
+  - first:
+      213: -4394138113655229887
+    second: wolk_85
+  - first:
+      213: -2282467983273978915
+    second: wolk_86
+  - first:
+      213: 5048047650382684313
+    second: wolk_87
+  - first:
+      213: -6942458785203655211
+    second: wolk_88
+  - first:
+      213: -3134290744565326453
+    second: wolk_89
+  - first:
+      213: -5931854026443144005
+    second: wolk_90
+  - first:
+      213: -896109176701320004
+    second: wolk_91
+  - first:
+      213: 5075527833854914992
+    second: wolk_92
+  - first:
+      213: 4736279563639965176
+    second: wolk_93
+  - first:
+      213: 645268758686990099
+    second: wolk_94
+  - first:
+      213: -8931549510138237083
+    second: wolk_95
+  - first:
+      213: -5308899142158088708
+    second: wolk_96
+  - first:
+      213: 1845219003760850609
+    second: wolk_97
+  - first:
+      213: 179301152434465635
+    second: wolk_98
+  - first:
+      213: -5377628231611870628
+    second: wolk_99
+  - first:
+      213: 6077687143497989912
+    second: wolk_100
+  - first:
+      213: 3035814301200509097
+    second: wolk_101
+  - first:
+      213: -4323765563128850930
+    second: wolk_102
+  - first:
+      213: -5649476501430730176
+    second: wolk_103
+  - first:
+      213: 3119183112666506790
+    second: wolk_104
+  - first:
+      213: 8825844283923090303
+    second: wolk_105
+  - first:
+      213: -7177670894684246299
+    second: wolk_106
+  - first:
+      213: 1643166642498414576
+    second: wolk_107
+  - first:
+      213: 7334056898928116661
+    second: wolk_108
+  - first:
+      213: 9117827515689313133
+    second: wolk_109
+  - first:
+      213: -2936881127598339854
+    second: wolk_110
+  - first:
+      213: -3669455555042572091
+    second: wolk_111
+  - first:
+      213: 4102959213569110341
+    second: wolk_112
+  - first:
+      213: 356911390998004626
+    second: wolk_113
+  - first:
+      213: 1394607332998733765
+    second: wolk_114
+  - first:
+      213: 7502754018606991075
+    second: wolk_115
+  - first:
+      213: 8094419218150553660
+    second: wolk_116
+  - first:
+      213: -4430604369499893385
+    second: wolk_117
+  - first:
+      213: 716030918349569843
+    second: wolk_118
+  - first:
+      213: -9216372311224184972
+    second: wolk_119
+  - first:
+      213: -8616744909109059558
+    second: wolk_120
+  - first:
+      213: -3866837099345407805
+    second: wolk_121
+  - first:
+      213: 4268419782599403235
+    second: wolk_122
+  - first:
+      213: -2656669393420977299
+    second: wolk_123
+  - first:
+      213: 8857395301595111959
+    second: wolk_124
+  - first:
+      213: -5645954393096327994
+    second: wolk_125
+  - first:
+      213: 7387236721215617526
+    second: wolk_126
+  - first:
+      213: -4421709994530202037
+    second: wolk_127
+  - first:
+      213: -9133088697006034864
+    second: wolk_128
+  - first:
+      213: -1260420026722920648
+    second: wolk_129
+  - first:
+      213: -6234496670580791705
+    second: wolk_130
+  - first:
+      213: -4037633508442258873
+    second: wolk_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wolk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 532
+        width: 349
+        height: 541
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044aee8696abe2b20800000000000000
+      internalID: 3111629354454393920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1016
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da50aa56ceaaa5710800000000000000
+      internalID: 1682845343070946733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_2
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1046
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30879cf0d52b33640800000000000000
+      internalID: 5058582919233763331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_3
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 978
+        width: 33
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437cf73bb8b3cc5a0800000000000000
+      internalID: -6499754691004479692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_4
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 522
+        width: 369
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4f4d757f7f8a640800000000000000
+      internalID: 5091592020444902599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1053
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed5a975aac162940800000000000000
+      internalID: 5270931931823496673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_6
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1036
+        width: 67
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb20c28a6f2c15c50800000000000000
+      internalID: 6652312489242133183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_7
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 530
+        width: 373
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc8bfddb0432e0b0800000000000000
+      internalID: -5700936952724091693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_8
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 990
+        width: 53
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e8be247da9b5610800000000000000
+      internalID: 1611051541046464113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_9
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 532
+        width: 351
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ace3e65c06b203a0800000000000000
+      internalID: -6700593131460236126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_10
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 961
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9ad867f7e1f25e0800000000000000
+      internalID: -1932292182319977995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_11
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 943
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70917e8acb3e205f0800000000000000
+      internalID: -791820185036711673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_12
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 899
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c86805f1ae01020800000000000000
+      internalID: 2310604029056945258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_13
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 858
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597de19748dac6a40800000000000000
+      internalID: 5362852040770770837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_14
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 850
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b227a35eaf3dbbaa0800000000000000
+      internalID: -6144084192075812309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_15
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 886
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fe6e67ae51c82e0800000000000000
+      internalID: -2122297227636969698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_16
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 882
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dab865475a49dcf0800000000000000
+      internalID: -227068567518397742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_17
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 767
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737b513f20a0f7530800000000000000
+      internalID: 3854810813836932919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_18
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 769
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10c747d506c47240800000000000000
+      internalID: 4788670032190619679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_19
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 764
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b87e7114dbf99f60800000000000000
+      internalID: 8041735497891870899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_20
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 771
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b031de1934878630800000000000000
+      internalID: 3929254580769075378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_21
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 751
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9ef0771cbe33ef0800000000000000
+      internalID: -129500748104865368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_22
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 720
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74174bda2b96b9d00800000000000000
+      internalID: 980493560022593863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_23
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 753
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83bc7c5dbb49ad10800000000000000
+      internalID: 2137322774836589454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_24
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 726
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1da7785534d6140800000000000000
+      internalID: 4714498419551031773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_25
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 703
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4947c71e837c3a0800000000000000
+      internalID: -6645280184055065425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_26
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 495
+        width: 121
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e054d36d6487840800000000000000
+      internalID: 5222001653900971543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_27
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 714
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ab714f971fe5940800000000000000
+      internalID: 5286928518668073600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 7
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8996ec1b68fb7e120800000000000000
+      internalID: 2443131908101400984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_29
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 677
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bb1da24d3b6b610800000000000000
+      internalID: 1636693238428580685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_30
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 688
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf24cb3883eb3850800000000000000
+      internalID: 6357925473221357489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_31
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 653
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7c43190f0bb6800800000000000000
+      internalID: 606773122086258597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 631
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c569582aa1fc2f0800000000000000
+      internalID: -950511711023637468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_33
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 607
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7227e580d4319b0800000000000000
+      internalID: -5110656453795764262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_34
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 591
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7d4c5da609a37d0800000000000000
+      internalID: -2937877018378446882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_35
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 592
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d537e9e103b5e6880800000000000000
+      internalID: -8615848774882921635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_36
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 516
+        width: 124
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcee2190c71a81120800000000000000
+      internalID: 2384833556792929999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_37
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 563
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233857d06844aceb0800000000000000
+      internalID: -4698867918665579726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_38
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 574
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b030f93ffcd18a0800000000000000
+      internalID: -6332676855761269983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_39
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 576
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59192f6e693ab0fd0800000000000000
+      internalID: -2374624509992726123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_40
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 524
+        width: 48
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246a934b8f4456860800000000000000
+      internalID: 7522494587558536770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_41
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 578
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556e134e62e752a50800000000000000
+      internalID: 6495736743054141013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_42
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 570
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fdfcbbf94590470800000000000000
+      internalID: 8361307228217532277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_43
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 570
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6206b6fe5122240800000000000000
+      internalID: 4765395473754236579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_44
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 574
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3930a2dabf8c4020800000000000000
+      internalID: 2327393140004108603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_45
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 562
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bb58e8e7b27a460800000000000000
+      internalID: 7252813547460475738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_46
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 543
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107b7248b28f85440800000000000000
+      internalID: 4924959058314114817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_47
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 540
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f585d25ebb2d25380800000000000000
+      internalID: -8983886602205046689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_48
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 554
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ceddb33e551fa130800000000000000
+      internalID: 3580103723122024136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_49
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 499
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca55eee7a617ea700800000000000000
+      internalID: 553504506423170476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_50
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 549
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c85878a011c01570800000000000000
+      internalID: 8435454379355035843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_51
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 548
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817fd0a190322d9f0800000000000000
+      internalID: -445254891157457128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_52
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 558
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59612aa1af8e7000800000000000000
+      internalID: 35623771572365662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_53
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 545
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ba711c07c736e80800000000000000
+      internalID: -8186562873911694515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_54
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 534
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acab303179c131640800000000000000
+      internalID: 5049411042397108938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_55
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 557
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605c14adb6cf773d0800000000000000
+      internalID: -3208818669324745466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_56
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 556
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a5600be892f4210800000000000000
+      internalID: 1319318908658145842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_57
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 552
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a5f48d508147350800000000000000
+      internalID: 6013457815829437068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 535
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fdf99af81981e90800000000000000
+      internalID: -7054728770063704273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_59
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 534
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d998bce856d7d2e10800000000000000
+      internalID: 2174532070230690205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_60
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 529
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629d8c7d134065bc0800000000000000
+      internalID: -3794841023892891354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_61
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 534
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19ae988347e3d550800000000000000
+      internalID: 6184540990550747419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_62
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 542
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1303e9b7333b252e0800000000000000
+      internalID: -2138449839348895695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_63
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 542
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe58580bf315dbf70800000000000000
+      internalID: 9204602547401491951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_64
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 533
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a4e6b11e9d03490800000000000000
+      internalID: -7768469796363023823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_65
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 537
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdd6952902013ec0800000000000000
+      internalID: -3589085189728969268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_66
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 536
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0754929101386c940800000000000000
+      internalID: 5316080515322299760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 381
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca76ef69526b9ab70800000000000000
+      internalID: 8910853610292537260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_68
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 509
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0680a036d3ed5a0800000000000000
+      internalID: -6494686117042298656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_69
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 397
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd689eebec7d7f00800000000000000
+      internalID: 1116185635419876799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_70
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 319
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9530517ad7ec039e0800000000000000
+      internalID: -1643586824920824999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_71
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 11
+        width: 345
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e97f2895dc35cbb0800000000000000
+      internalID: -4916456530126079514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_72
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 520
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de45117bfc3cb0e0800000000000000
+      internalID: -2252858662960410925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_73
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 524
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ae3067bc6f9e3b0800000000000000
+      internalID: -5482579717628106214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_74
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 422
+        width: 35
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab28caf81e5041a60800000000000000
+      internalID: 7643740933890802362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_75
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 469
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860fc7a8cf0949ed0800000000000000
+      internalID: -2408140486406770584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_76
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 485
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7448aba3280834a40800000000000000
+      internalID: 5351262079065687111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_77
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 485
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbfaca7ca716a860800000000000000
+      internalID: 7540740655640411064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_78
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 493
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f6d3c4cbe779de0800000000000000
+      internalID: -1326452218039275701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_79
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 489
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ab377781de1d3b0800000000000000
+      internalID: -5489345781448852846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_80
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 485
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5004d1070323d18d0800000000000000
+      internalID: -2874085803571724283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_81
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 489
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61fab256349103f0800000000000000
+      internalID: -936304286479224467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_82
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 501
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6a77328e0eb16c0800000000000000
+      internalID: -4171493342196554039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b23de9cbb26f81d0800000000000000
+      internalID: -3346347439426817357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_84
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 412
+        width: 41
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141193322f0e1c890800000000000000
+      internalID: -7439417778861698751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_85
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 390
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1423391baa2e403c0800000000000000
+      internalID: -4394138113655229887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_86
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 370
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd390c5567b0350e0800000000000000
+      internalID: -2282467983273978915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_87
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 343
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9902e42a7944e0640800000000000000
+      internalID: 5048047650382684313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_88
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 307
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd6520848e67af90800000000000000
+      internalID: -6942458785203655211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_89
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 323
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d936b8c23c084d0800000000000000
+      internalID: -3134290744565326453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_90
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 311
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4c266f032ddada0800000000000000
+      internalID: -5931854026443144005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 281
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb400ca93716093f0800000000000000
+      internalID: -896109176701320004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_92
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 287
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1b7807ca5ef6640800000000000000
+      internalID: 5075527833854914992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_93
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 248
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5c3b35b25aab140800000000000000
+      internalID: 4736279563639965176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_94
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 216
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ff13a648474f800800000000000000
+      internalID: 645268758686990099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_95
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 246
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f656aba03cc0480800000000000000
+      internalID: -8931549510138237083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_96
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 183
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf58a43ab500356b0800000000000000
+      internalID: -5308899142158088708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_97
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 204
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b637f358e88b9910800000000000000
+      internalID: 1845219003760850609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_98
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 220
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bacaab2710d7200800000000000000
+      internalID: 179301152434465635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_99
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 198
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5299a08d93de55b0800000000000000
+      internalID: -5377628231611870628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_100
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 181
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff72c8148485450800000000000000
+      internalID: 6077687143497989912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_101
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 144
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a86b13c501612a20800000000000000
+      internalID: 3035814301200509097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_102
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 94
+        width: 19
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0653ade026eef3c0800000000000000
+      internalID: -4323765563128850930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_103
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 118
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0420e4ddd070991b0800000000000000
+      internalID: -5649476501430730176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_104
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 151
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62662ebc380994b20800000000000000
+      internalID: 3119183112666506790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_105
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 41
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bc52a6d92bb7a70800000000000000
+      internalID: 8825844283923090303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_106
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 38
+        width: 95
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee6fa7a95ac36c90800000000000000
+      internalID: -7177670894684246299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_107
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 112
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7a3e00b53bdc610800000000000000
+      internalID: 1643166642498414576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b30d1f54edc7c560800000000000000
+      internalID: 7334056898928116661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_109
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 78
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63a1f331d7098e70800000000000000
+      internalID: 9117827515689313133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_110
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 0
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8c3f9bc2a1e37d0800000000000000
+      internalID: -2936881127598339854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_111
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 68
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c88a924d99731dc0800000000000000
+      internalID: -3669455555042572091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_112
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 103
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541f3b49aa3a0f830800000000000000
+      internalID: 4102959213569110341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_113
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 32
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2930ab4e40104f400800000000000000
+      internalID: 356911390998004626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_114
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 42
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf5b8cfaf3aa5310800000000000000
+      internalID: 1394607332998733765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_115
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 15
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6443457032f1860800000000000000
+      internalID: 7502754018606991075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_116
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 12
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3875f09467255070800000000000000
+      internalID: 8094419218150553660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_117
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 9
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7715aafdcc45382c0800000000000000
+      internalID: -4430604369499893385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_118
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 25
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f3c68935adfe900800000000000000
+      internalID: 716030918349569843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_119
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 0
+        width: 129
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f8cbf963ed81080800000000000000
+      internalID: -9216372311224184972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_120
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 31
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10266c982c2b6880800000000000000
+      internalID: -8616744909109059558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_121
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 27
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c01731452c365ac0800000000000000
+      internalID: -3866837099345407805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_122
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 0
+        width: 115
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6661e5d297c3b30800000000000000
+      internalID: 4268419782599403235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_123
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 13
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b7d77234d912bd0800000000000000
+      internalID: -2656669393420977299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_124
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 0
+        width: 80
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7126aca291acbea70800000000000000
+      internalID: 8857395301595111959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_125
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccef6d946a85a1b0800000000000000
+      internalID: -5645954393096327994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_126
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f937cf98acb48660800000000000000
+      internalID: 7387236721215617526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_127
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e9b3cef2ee2a2c0800000000000000
+      internalID: -4421709994530202037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_128
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 82
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050f1d02830c04180800000000000000
+      internalID: -9133088697006034864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_129
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 0
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8375467e9a6128ee0800000000000000
+      internalID: -1260420026722920648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_130
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 0
+        width: 39
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7662da45f4e9a79a0800000000000000
+      internalID: -6234496670580791705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wolk_131
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 0
+        width: 93
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742c51467b177f7c0800000000000000
+      internalID: -4037633508442258873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wolk_0: 3111629354454393920
+      wolk_1: 1682845343070946733
+      wolk_10: -1932292182319977995
+      wolk_100: 6077687143497989912
+      wolk_101: 3035814301200509097
+      wolk_102: -4323765563128850930
+      wolk_103: -5649476501430730176
+      wolk_104: 3119183112666506790
+      wolk_105: 8825844283923090303
+      wolk_106: -7177670894684246299
+      wolk_107: 1643166642498414576
+      wolk_108: 7334056898928116661
+      wolk_109: 9117827515689313133
+      wolk_11: -791820185036711673
+      wolk_110: -2936881127598339854
+      wolk_111: -3669455555042572091
+      wolk_112: 4102959213569110341
+      wolk_113: 356911390998004626
+      wolk_114: 1394607332998733765
+      wolk_115: 7502754018606991075
+      wolk_116: 8094419218150553660
+      wolk_117: -4430604369499893385
+      wolk_118: 716030918349569843
+      wolk_119: -9216372311224184972
+      wolk_12: 2310604029056945258
+      wolk_120: -8616744909109059558
+      wolk_121: -3866837099345407805
+      wolk_122: 4268419782599403235
+      wolk_123: -2656669393420977299
+      wolk_124: 8857395301595111959
+      wolk_125: -5645954393096327994
+      wolk_126: 7387236721215617526
+      wolk_127: -4421709994530202037
+      wolk_128: -9133088697006034864
+      wolk_129: -1260420026722920648
+      wolk_13: 5362852040770770837
+      wolk_130: -6234496670580791705
+      wolk_131: -4037633508442258873
+      wolk_14: -6144084192075812309
+      wolk_15: -2122297227636969698
+      wolk_16: -227068567518397742
+      wolk_17: 3854810813836932919
+      wolk_18: 4788670032190619679
+      wolk_19: 8041735497891870899
+      wolk_2: 5058582919233763331
+      wolk_20: 3929254580769075378
+      wolk_21: -129500748104865368
+      wolk_22: 980493560022593863
+      wolk_23: 2137322774836589454
+      wolk_24: 4714498419551031773
+      wolk_25: -6645280184055065425
+      wolk_26: 5222001653900971543
+      wolk_27: 5286928518668073600
+      wolk_28: 2443131908101400984
+      wolk_29: 1636693238428580685
+      wolk_3: -6499754691004479692
+      wolk_30: 6357925473221357489
+      wolk_31: 606773122086258597
+      wolk_32: -950511711023637468
+      wolk_33: -5110656453795764262
+      wolk_34: -2937877018378446882
+      wolk_35: -8615848774882921635
+      wolk_36: 2384833556792929999
+      wolk_37: -4698867918665579726
+      wolk_38: -6332676855761269983
+      wolk_39: -2374624509992726123
+      wolk_4: 5091592020444902599
+      wolk_40: 7522494587558536770
+      wolk_41: 6495736743054141013
+      wolk_42: 8361307228217532277
+      wolk_43: 4765395473754236579
+      wolk_44: 2327393140004108603
+      wolk_45: 7252813547460475738
+      wolk_46: 4924959058314114817
+      wolk_47: -8983886602205046689
+      wolk_48: 3580103723122024136
+      wolk_49: 553504506423170476
+      wolk_5: 5270931931823496673
+      wolk_50: 8435454379355035843
+      wolk_51: -445254891157457128
+      wolk_52: 35623771572365662
+      wolk_53: -8186562873911694515
+      wolk_54: 5049411042397108938
+      wolk_55: -3208818669324745466
+      wolk_56: 1319318908658145842
+      wolk_57: 6013457815829437068
+      wolk_58: -7054728770063704273
+      wolk_59: 2174532070230690205
+      wolk_6: 6652312489242133183
+      wolk_60: -3794841023892891354
+      wolk_61: 6184540990550747419
+      wolk_62: -2138449839348895695
+      wolk_63: 9204602547401491951
+      wolk_64: -7768469796363023823
+      wolk_65: -3589085189728969268
+      wolk_66: 5316080515322299760
+      wolk_67: 8910853610292537260
+      wolk_68: -6494686117042298656
+      wolk_69: 1116185635419876799
+      wolk_7: -5700936952724091693
+      wolk_70: -1643586824920824999
+      wolk_71: -4916456530126079514
+      wolk_72: -2252858662960410925
+      wolk_73: -5482579717628106214
+      wolk_74: 7643740933890802362
+      wolk_75: -2408140486406770584
+      wolk_76: 5351262079065687111
+      wolk_77: 7540740655640411064
+      wolk_78: -1326452218039275701
+      wolk_79: -5489345781448852846
+      wolk_8: 1611051541046464113
+      wolk_80: -2874085803571724283
+      wolk_81: -936304286479224467
+      wolk_82: -4171493342196554039
+      wolk_83: -3346347439426817357
+      wolk_84: -7439417778861698751
+      wolk_85: -4394138113655229887
+      wolk_86: -2282467983273978915
+      wolk_87: 5048047650382684313
+      wolk_88: -6942458785203655211
+      wolk_89: -3134290744565326453
+      wolk_9: -6700593131460236126
+      wolk_90: -5931854026443144005
+      wolk_91: -896109176701320004
+      wolk_92: 5075527833854914992
+      wolk_93: 4736279563639965176
+      wolk_94: 645268758686990099
+      wolk_95: -8931549510138237083
+      wolk_96: -5308899142158088708
+      wolk_97: 1845219003760850609
+      wolk_98: 179301152434465635
+      wolk_99: -5377628231611870628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

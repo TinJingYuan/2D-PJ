@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/GameStart.unity
+    guid: ca0297ff810434c5c8b8e10487ac6abd
+  - enabled: 0
+    path: Assets/Scenes/First.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: "Assets/Scenes/\u5B78\u6821.unity"
+    guid: 66d2136c6e43e99409f971e3fb2bac24
+  - enabled: 1
+    path: Assets/Scenes/Street_Day1.unity
+    guid: a5ec96facb90a8d4ab012aaf29bfb6ce
+  - enabled: 1
+    path: Assets/Scenes/Home_Day1.unity
+    guid: 54466b6a619edc74ab5530f202819f23
+  - enabled: 1
+    path: "Assets/Scenes/\u5E02\u5834.unity"
+    guid: c316b3ab5e3629b4dbb534075c4d009a
+  - enabled: 1
+    path: Assets/Scenes/Home_Day2.unity
+    guid: 84b59a99cdf3c4f4c94caf69e14fc795
+  - enabled: 1
+    path: Assets/Scenes/Street_Day2.unity
+    guid: 0518439e2284b4134a9dd30ac486addc
+  - enabled: 1
+    path: Assets/Scenes/New Home.unity
+    guid: 4356bb7bf0c09449ca95fa8f6d34532e
+  - enabled: 1
+    path: Assets/Scenes/New Home Interior.unity
+    guid: 4a48d0db0b3a43a2ad47d55295f60693
+  - enabled: 1
+    path: Assets/Scenes/New Home Morning.unity
+    guid: 25ca1839ac8645099aa700fd25e77103
+  - enabled: 1
+    path: Assets/Scenes/New Home Assembly.unity
+    guid: 63d213d61c2a4384921de26eda56ced3
+  - enabled: 1
+    path: Assets/Scenes/Cultivation Area.unity
+    guid: f1184594ee1b4403afb83b2ed6f86754
+  - enabled: 1
+    path: Assets/Scenes/ManagementOfficeInterior.unity
+    guid: 732a7268e182f4862bb0619ec8820a0b
+  - enabled: 1
+    path: Assets/Scenes/ForestEdgeClearing.unity
+    guid: f3db09bec95f14b36a36ace870072768
+  - enabled: 1
+    path: Assets/Scenes/GrainWarehouseExterior.unity
+    guid: 9b4f1b976b45145f8aaf9f062042e51d
+  - enabled: 1
+    path: Assets/Scenes/GrainWarehouseInterior.unity
+    guid: fdb9df4fd797f4ed999ff7662ca769e9
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

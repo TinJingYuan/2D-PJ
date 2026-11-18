@@ -1,0 +1,3 @@
+PASS: existing three-page handoff, movement/input lock, held F, duplicate rejection, page-two reload/resume.
+PASS: pages 2-4 content/order/text bounds; completion once, GameFlag set, movement restored.
+PASS: Completed reload does not replay, safe endpoint. Focused Play Mode simulation with completed-workday fixture; not full labor or human walkthrough.

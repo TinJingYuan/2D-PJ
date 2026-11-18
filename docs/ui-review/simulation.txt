@@ -1,0 +1,17 @@
+Resumed at Interior with completed-building/parent-dialogue fixture; earlier New Home and parent checks are recorded separately.
+Interior: shared HUD, saved rest panel, old quest references retained.
+Interior: both parent F dialogues close, broadcasts update original quest 2/2.
+Interior: bed F opens saved styled choice; cancel via existing default option + Enter (global Esc quit conflict retained).
+Interior: cancellation via Enter restores exploration; rest reopens.
+Interior: confirm rest/night card -> Morning original scene transition passed.
+Morning: wake dialogue, shared HUD, fixed F prompt and F exit -> Assembly passed.
+Assembly: announcement closes, original dispersal/quest update passed.
+Assembly: working-group F/dialogue -> Cultivation original scene travel passed.
+Cultivation: original HUD/prompt and report-in dialogue passed.
+Cultivation: real clearing F updates original 1/4 and before/after; reference not changed.
+Test fixture: remaining farming marked complete only to isolate report/ration/return UI checks.
+Cultivation: report and ration original dialogue/F branches passed (completed-work fixture).
+Cultivation -> Assembly return scene passed; no retained field Canvas.
+Assembly -> Morning original return-to-house F travel passed.
+Morning: return/rest -> 3-page story, HUD/prompt hidden and completion endpoint passed.
+PASS: All five scene scoped UI simulations passed. Farming remainder was a fixture, not a full labor test.

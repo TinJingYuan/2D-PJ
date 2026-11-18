@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986c2b58006ef49b58d4526619d84882, type: 3}
+  m_Name: ParentsRationQuestion
+  m_EditorClassIdentifier: Assembly-CSharp::IllustratedStory
+  storyId: PARENTS_RATION_QUESTION
+  splitIllustrationLayout: 1
+  pages:
+  - illustration: {fileID: 21300000, guid: 6b9457de2d01a4001a7ae3abf8ead806, type: 3}
+    narration: "<b>\u8D8A\u4F86\u8D8A\u5C11\u7684\u914D\u7D66</b>\n\n<b>\u65C1\u767D</b>\n\u9019\u5E7E\u9031\uFF0C\u7530\u88E1\u7684\u5DE5\u4F5C\u6C92\u6709\u6E1B\u5C11\u3002\n\u4F46\u6BCF\u500B\u5BB6\u5EAD\u9818\u5230\u7684\u7CE7\u98DF\uFF0C\u537B\u4E00\u5929\u6BD4\u4E00\u5929\u5C11\u3002"
+    dialogueLines:
+    - "<b>\u65C1\u767D</b>\n\u9019\u5E7E\u9031\uFF0C\u7530\u88E1\u7684\u5DE5\u4F5C\u6C92\u6709\u6E1B\u5C11\u3002"
+    - "<b>\u65C1\u767D</b>\n\u4F46\u6BCF\u500B\u5BB6\u5EAD\u9818\u5230\u7684\u7CE7\u98DF\uFF0C\u537B\u4E00\u5929\u6BD4\u4E00\u5929\u5C11\u3002"
+  - illustration: {fileID: 21300000, guid: 5af454faf8e804a45b0ebe4c7fa5ea27, type: 3}
+    narration: "<b>\u7236\u6BCD\u63D0\u51FA\u7591\u554F</b>\n\n<b>\u7236\u89AA</b>\n\u6211\u5011\u6BCF\u5929\u90FD\u5728\u7530\u88E1\u5DE5\u4F5C\uFF0C\u4E5F\u770B\u898B\u4F5C\u7269\u6536\u6210\u3002\n\u70BA\u4EC0\u9EBC\u914D\u7D66\u53CD\u800C\u8D8A\u4F86\u8D8A\u5C11\uFF1F\n<b>\u6BCD\u89AA</b>\n\u5BB6\u88E1\u7684\u5B69\u5B50\u5DF2\u7D93\u5403\u4E0D\u98FD\u4E86\u3002\n\u6211\u5011\u53EA\u662F\u60F3\u77E5\u9053\u539F\u56E0\u3002"
+    dialogueLines:
+    - "<b>\u7236\u89AA</b>\n\u6211\u5011\u6BCF\u5929\u90FD\u5728\u7530\u88E1\u5DE5\u4F5C\uFF0C\u4E5F\u770B\u898B\u4F5C\u7269\u6536\u6210\u3002"
+    - "<b>\u7236\u89AA</b>\n\u70BA\u4EC0\u9EBC\u914D\u7D66\u53CD\u800C\u8D8A\u4F86\u8D8A\u5C11\uFF1F"
+    - "<b>\u6BCD\u89AA</b>\n\u5BB6\u88E1\u7684\u5B69\u5B50\u5DF2\u7D93\u5403\u4E0D\u98FD\u4E86\u3002"
+    - "<b>\u6BCD\u89AA</b>\n\u6211\u5011\u53EA\u662F\u60F3\u77E5\u9053\u539F\u56E0\u3002"
+    linePortraits:
+    - {fileID: 21300000, guid: 0193ca55cfb95725b38a278666f9877a, type: 3}
+    - {fileID: 21300000, guid: 0193ca55cfb95725b38a278666f9877a, type: 3}
+    - {fileID: 21300000, guid: 6ab2a87c6a835708aa0f7a2781b78ca8, type: 3}
+    - {fileID: 21300000, guid: 6ab2a87c6a835708aa0f7a2781b78ca8, type: 3}
+  - illustration: {fileID: 21300000, guid: 83c8825910353448b8cf08ca1ca5bc0f, type: 3}
+    narration: "<b>\u7D44\u7E54\u62D2\u7D55\u56DE\u7B54</b>\n\n<b>\u7D44\u7E54\u4EBA\u54E1</b>\n\u7CE7\u98DF\u7531\u7D44\u7E54\u7D71\u4E00\u5206\u914D\u3002\n\u4F60\u5011\u53EA\u9700\u8981\u5B8C\u6210\u5DE5\u4F5C\u3002\n<b>\u7236\u89AA</b>\n\u53EF\u662F\u90A3\u4E9B\u7CE7\u98DF\u7A76\u7ADF\u9001\u53BB\u54EA\u88E1\u4E86\uFF1F"
+    dialogueLines:
+    - "<b>\u7D44\u7E54\u7BA1\u7406\u54E1</b>\n\u7CE7\u98DF\u7531\u7D44\u7E54\u7D71\u4E00\u5206\u914D\u3002"
+    - "<b>\u7D44\u7E54\u7BA1\u7406\u54E1</b>\n\u4F60\u5011\u53EA\u9700\u8981\u5B8C\u6210\u5DE5\u4F5C\u3002"
+    - "<b>\u7236\u89AA</b>\n\u53EF\u662F\u90A3\u4E9B\u7CE7\u98DF\u7A76\u7ADF\u9001\u53BB\u54EA\u88E1\u4E86\uFF1F"
+    linePortraits:
+    - {fileID: 21300000, guid: d7b64344cb755d2ea44e2597b8480f02, type: 3}
+    - {fileID: 21300000, guid: d7b64344cb755d2ea44e2597b8480f02, type: 3}
+    - {fileID: 21300000, guid: 0193ca55cfb95725b38a278666f9877a, type: 3}
+  - illustration: {fileID: 21300000, guid: c1eaf5594ddd441609e61e3564432577, type: 3}
+    narration: "<b>\u5371\u96AA\u7684\u8CEA\u554F</b>\n\n<b>\u7D44\u7E54\u4EBA\u54E1</b>\n\u807D\u8AAA\u4F60\u4EE5\u524D\u662F\u6559\u66F8\u7684\uFF1F\n\u96E3\u602A\u9019\u9EBC\u559C\u6B61\u8CEA\u554F\u7D44\u7E54\u3002\n<b>\u6BCD\u89AA</b>\n\u6211\u5011\u6C92\u6709\u8981\u53CD\u6297\uFF0C\u53EA\u662F\u5E0C\u671B\u4E00\u5BB6\u4EBA\u80FD\u6D3B\u4E0B\u53BB\u3002\n<b>\u7D44\u7E54\u4EBA\u54E1</b>\n\u4F60\u5011\u7684\u610F\u898B\uFF0C\u6211\u5011\u6703\u8A18\u4E0B\u4F86\u3002\n<b>\u65C1\u767D</b>\n\u90A3\u5929\uFF0C\u5C0F\u660E\u7B2C\u4E00\u6B21\u767C\u73FE\uFF0C\u9023\u8A62\u554F\u98DF\u7269\u7684\u53BB\u5411\uFF0C\u4E5F\u53EF\u80FD\u6210\u70BA\u4E00\u7A2E\u7F6A\u3002"
+    dialogueLines:
+    - "<b>\u7D44\u7E54\u7BA1\u7406\u54E1</b>\n\u807D\u8AAA\u4F60\u4EE5\u524D\u662F\u6559\u66F8\u7684\uFF1F"
+    - "<b>\u7D44\u7E54\u7BA1\u7406\u54E1</b>\n\u96E3\u602A\u9019\u9EBC\u559C\u6B61\u8CEA\u554F\u7D44\u7E54\u3002"
+    - "<b>\u6BCD\u89AA</b>\n\u6211\u5011\u6C92\u6709\u8981\u53CD\u6297\uFF0C\u53EA\u662F\u5E0C\u671B\u4E00\u5BB6\u4EBA\u80FD\u6D3B\u4E0B\u53BB\u3002"
+    - "<b>\u7D44\u7E54\u7BA1\u7406\u54E1</b>\n\u4F60\u5011\u7684\u610F\u898B\uFF0C\u6211\u5011\u6703\u8A18\u4E0B\u4F86\u3002"
+    - "<b>\u65C1\u767D</b>\n\u90A3\u5929\uFF0C\u5C0F\u660E\u7B2C\u4E00\u6B21\u767C\u73FE\uFF0C\u9023\u8A62\u554F\u98DF\u7269\u7684\u53BB\u5411\uFF0C\u4E5F\u53EF\u80FD\u6210\u70BA\u4E00\u7A2E\u7F6A\u3002"
+    linePortraits:
+    - {fileID: 21300000, guid: d7b64344cb755d2ea44e2597b8480f02, type: 3}
+    - {fileID: 21300000, guid: d7b64344cb755d2ea44e2597b8480f02, type: 3}
+    - {fileID: 21300000, guid: 6ab2a87c6a835708aa0f7a2781b78ca8, type: 3}
+    - {fileID: 21300000, guid: d7b64344cb755d2ea44e2597b8480f02, type: 3}
+    - {fileID: 0}

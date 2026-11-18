@@ -1,0 +1,3 @@
+PASS: original third-page handoff, four unique visible images; same-image line advance, held F, movement lock, duplicate rejection, page-two reload/resume.
+PASS: all 14 dialogue lines, correct corresponding Sprite retained until each page ends, text fits, completion once, control restored.
+PASS: Completed reload safe; focused Play Mode simulation, not full labor day or human walkthrough.

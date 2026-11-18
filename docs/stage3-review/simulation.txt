@@ -1,0 +1,11 @@
+PASS: Existing final ration illustration advances into the new handoff.
+PASS: Handoff holds movement and requires released/new F per line.
+PASS: Empty home: parents and daily dialogue disabled only in Stage 3; original furniture retained.
+PASS: Door-first investigation permits leaving before investigating the bed.
+PASS: Manager before prerequisites gives ordinary dialogue without advancing C.
+PASS: Both clues, any-order progression, completed bed filtering and correct HUD verified.
+PASS: Neighbor re-readable; no premature witness or manager progress.
+PASS: Witness and manager/doubt dialogue completed; quest points back to the same witness.
+PASS: C ending, record/completion flags, next-stage objective, player restore and completed Scene reload verified.
+PASS: Leaving interaction range hides the shared F prompt.
+PASS: Alternate bed-first order completed. Focused Play Mode simulation with teleports and queued input; not a human full-playthrough.

@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 7336a1bc1b0a6455aa9e0e09f9ce9334
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1584641674917104319
+    second: Residence_Plot_Marker_0
+  - first:
+      213: 8528661782484325440
+    second: Residence_Plot_Marker_1
+  - first:
+      213: -329786485454296743
+    second: Residence_Plot_Marker_2
+  - first:
+      213: -6667907537128528378
+    second: Residence_Plot_Marker_3
+  - first:
+      213: -8474787640244803960
+    second: Residence_Plot_Marker_4
+  - first:
+      213: -5946512095674356661
+    second: Residence_Plot_Marker_5
+  - first:
+      213: 1109387392399978746
+    second: Residence_Plot_Marker_6
+  - first:
+      213: -1544267867531436381
+    second: Residence_Plot_Marker_7
+  - first:
+      213: 7249414027718178529
+    second: Residence_Plot_Marker_8
+  - first:
+      213: -7779202997537992940
+    second: Residence_Plot_Marker_9
+  - first:
+      213: -2645605391354545388
+    second: Residence_Plot_Marker_10
+  - first:
+      213: -8211491673387643961
+    second: Residence_Plot_Marker_11
+  - first:
+      213: -6754395012907886071
+    second: Residence_Plot_Marker_12
+  - first:
+      213: 1370640584330672719
+    second: Residence_Plot_Marker_13
+  - first:
+      213: 666571556705666863
+    second: Residence_Plot_Marker_14
+  - first:
+      213: 19093942121657928
+    second: Residence_Plot_Marker_15
+  - first:
+      213: 7949785550272623668
+    second: Residence_Plot_Marker_16
+  - first:
+      213: 7655976189447269575
+    second: Residence_Plot_Marker_17
+  - first:
+      213: -2168516333814046486
+    second: Residence_Plot_Marker_18
+  - first:
+      213: -2923177752209699677
+    second: Residence_Plot_Marker_19
+  - first:
+      213: -3455740401106141520
+    second: Residence_Plot_Marker_20
+  - first:
+      213: -7578886580950043635
+    second: Residence_Plot_Marker_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_0
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1001
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbac6b12537cdf510800000000000000
+      internalID: 1584641674917104319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_1
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 945
+        width: 29
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0449d6254b4eb5670800000000000000
+      internalID: 8528661782484325440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_2
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 931
+        width: 131
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959a5c250fc5c6bf0800000000000000
+      internalID: -329786485454296743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_3
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 991
+        width: 47
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606ed4e4c65d673a0800000000000000
+      internalID: -6667907537128528378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_4
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 998
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8866654ea81836a80800000000000000
+      internalID: -8474787640244803960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_5
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 983
+        width: 61
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c24c441ceb97da0800000000000000
+      internalID: -5946512095674356661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 984
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af03c42a4f5556f00800000000000000
+      internalID: 1109387392399978746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 945
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae1dbd6e88a19ae0800000000000000
+      internalID: -1544267867531436381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_8
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 945
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e630ef26a71b9460800000000000000
+      internalID: 7249414027718178529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_9
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 933
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f0818f618ba0490800000000000000
+      internalID: -7779202997537992940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_10
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 945
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b3470e9ebe84bd0800000000000000
+      internalID: -2645605391354545388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_11
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 927
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbc6a354dbea0e80800000000000000
+      internalID: -8211491673387643961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_12
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 933
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a94f6a5819342a0800000000000000
+      internalID: -6754395012907886071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 913
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a73c7795e750310800000000000000
+      internalID: 1370640584330672719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_14
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 913
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2702d69c43204900800000000000000
+      internalID: 666571556705666863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_15
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 919
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846f585d6d5d34000800000000000000
+      internalID: 19093942121657928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_16
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 897
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434788496df435e60800000000000000
+      internalID: 7949785550272623668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_17
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 39
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc6adcf7cd7f3a60800000000000000
+      internalID: 7655976189447269575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_18
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 41
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0a16932e1e7e1e0800000000000000
+      internalID: -2168516333814046486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 43
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac47307259ce67d0800000000000000
+      internalID: -2923177752209699677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_20
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 30
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be3a1c1a6eba00d0800000000000000
+      internalID: -3455740401106141520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Residence_Plot_Marker_21
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 29
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d047f7d2fc262d690800000000000000
+      internalID: -7578886580950043635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Residence_Plot_Marker_0: 1584641674917104319
+      Residence_Plot_Marker_1: 8528661782484325440
+      Residence_Plot_Marker_10: -2645605391354545388
+      Residence_Plot_Marker_11: -8211491673387643961
+      Residence_Plot_Marker_12: -6754395012907886071
+      Residence_Plot_Marker_13: 1370640584330672719
+      Residence_Plot_Marker_14: 666571556705666863
+      Residence_Plot_Marker_15: 19093942121657928
+      Residence_Plot_Marker_16: 7949785550272623668
+      Residence_Plot_Marker_17: 7655976189447269575
+      Residence_Plot_Marker_18: -2168516333814046486
+      Residence_Plot_Marker_19: -2923177752209699677
+      Residence_Plot_Marker_2: -329786485454296743
+      Residence_Plot_Marker_20: -3455740401106141520
+      Residence_Plot_Marker_21: -7578886580950043635
+      Residence_Plot_Marker_3: -6667907537128528378
+      Residence_Plot_Marker_4: -8474787640244803960
+      Residence_Plot_Marker_5: -5946512095674356661
+      Residence_Plot_Marker_6: 1109387392399978746
+      Residence_Plot_Marker_7: -1544267867531436381
+      Residence_Plot_Marker_8: 7249414027718178529
+      Residence_Plot_Marker_9: -7779202997537992940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

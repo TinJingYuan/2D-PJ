@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: d21875e874dbf4792ab3156ac1c5c988
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7223156049113076105
+    second: NewHome_Bed_0
+  - first:
+      213: 1981637155446889512
+    second: NewHome_Bed_1
+  - first:
+      213: 218637032129006681
+    second: NewHome_Bed_2
+  - first:
+      213: 2343661385265494414
+    second: NewHome_Bed_3
+  - first:
+      213: 8120707590827973175
+    second: NewHome_Bed_4
+  - first:
+      213: -9220202260725053220
+    second: NewHome_Bed_5
+  - first:
+      213: 4912059930981390905
+    second: NewHome_Bed_6
+  - first:
+      213: -7494253786834968787
+    second: NewHome_Bed_7
+  - first:
+      213: 1712748842916927030
+    second: NewHome_Bed_8
+  - first:
+      213: 1837015630520316668
+    second: NewHome_Bed_9
+  - first:
+      213: -8220753134884171956
+    second: NewHome_Bed_10
+  - first:
+      213: 6305153460814422855
+    second: NewHome_Bed_11
+  - first:
+      213: 5453603178421309279
+    second: NewHome_Bed_12
+  - first:
+      213: 5205590367576583514
+    second: NewHome_Bed_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.51832, y: 0.47576}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NewHome_Bed_0
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 854
+        width: 82
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ea66fd7d132cb90800000000000000
+      internalID: -7223156049113076105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_1
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 856
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c90246e70308b10800000000000000
+      internalID: 1981637155446889512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_2
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 837
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c8bcae831c80300800000000000000
+      internalID: 218637032129006681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1743
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89bc86dc9b568020800000000000000
+      internalID: 2343661385265494414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_4
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 802
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a9e1c478c82b070800000000000000
+      internalID: 8120707590827973175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_5
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 821
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8ca3405e24b0080800000000000000
+      internalID: -9220202260725053220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_6
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 769
+        width: 23
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a53956b742b2440800000000000000
+      internalID: 4912059930981390905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_7
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 805
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f531b13ef0ff790800000000000000
+      internalID: -7494253786834968787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_8
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 801
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63656838ff7e4c710800000000000000
+      internalID: 1712748842916927030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_9
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 775
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2f008abf36e7910800000000000000
+      internalID: 1837015630520316668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_10
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 774
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fcc0944940aed80800000000000000
+      internalID: -8220753134884171956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_11
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 789
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7432b2e9aa7608750800000000000000
+      internalID: 6305153460814422855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_12
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 791
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f4eb342371fab40800000000000000
+      internalID: 5453603178421309279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewHome_Bed_13
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 47
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5de891ebd8fd3840800000000000000
+      internalID: 5205590367576583514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NewHome_Bed_0: -7223156049113076105
+      NewHome_Bed_1: 1981637155446889512
+      NewHome_Bed_10: -8220753134884171956
+      NewHome_Bed_11: 6305153460814422855
+      NewHome_Bed_12: 5453603178421309279
+      NewHome_Bed_13: 5205590367576583514
+      NewHome_Bed_2: 218637032129006681
+      NewHome_Bed_3: 2343661385265494414
+      NewHome_Bed_4: 8120707590827973175
+      NewHome_Bed_5: -9220202260725053220
+      NewHome_Bed_6: 4912059930981390905
+      NewHome_Bed_7: -7494253786834968787
+      NewHome_Bed_8: 1712748842916927030
+      NewHome_Bed_9: 1837015630520316668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: RedDustInteriorFurnitureV1
+  assetBundleName: 
+  assetBundleVariant: 
